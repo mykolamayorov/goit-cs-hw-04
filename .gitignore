@@ -1,64 +1,68 @@
-# Byte-compiled / optimized / DLL files
+# ===============================
+# Python build and cache files
+# ===============================
 __pycache__/
 *.py[cod]
 *$py.class
 
-# C extensions
-*.so
-
-# Distribution / packaging
-.Python
-env/
+# ===============================
+# Virtual environments
+# ===============================
+.venv/
 venv/
+env/
 ENV/
 env.bak/
 venv.bak/
-.venv/
-pip-wheel-metadata/
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-*.egg-info/
-.installed.cfg
-*.egg
 
-# Unit test / coverage reports
-.coverage
+# ===============================
+# IDE / Editor files
+# ===============================
+.vscode/
+.idea/
+*.code-workspace
+
+# ===============================
+# macOS / Windows system files
+# ===============================
+.DS_Store
+Thumbs.db
+
+# ===============================
+# Logs and temp files
+# ===============================
+*.log
+*.tmp
+
+# ===============================
+# Python package / distribution
+# ===============================
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# ===============================
+# Test / Coverage / Cache
+# ===============================
 .tox/
 .nox/
 .pytest_cache/
+.coverage
 coverage.xml
-htmlcov/
 .cache/
+htmlcov/
 
-# Jupyter Notebook checkpoints
-.ipynb_checkpoints
-
-# MyPy, Pyre, Pytype
+# ===============================
+# Mypy / Pyre / Pytype
+# ===============================
 .mypy_cache/
 .dmypy.json
 .pyre/
 .pytype/
 
-# VSCode / IDE
-.vscode/
-.idea/
-
-# macOS / system files
-.DS_Store
-Thumbs.db
-
-# Logs and temporary files
-*.log
-*.tmp
-
-# Ignore generated text files (optional)
-texts/
+# ===============================
+# Do NOT ignore the texts folder or its contents
+# ===============================
+# (No entries for texts/)
